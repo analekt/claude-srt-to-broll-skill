@@ -136,3 +136,7 @@ node scripts/render.mjs draft examples/plan.json --out /tmp/drafts
 - Premiere で保存していない編集は読めません。照合の前に保存してください。
 - XML を書き出した後に編集を変えたら、書き出し直しが必要です。古い XML のままだと、図解の時刻がずれます。
 - 図解の動画は背景つきで、透過ではありません。ワイプは、図解より上のトラックに載せます。
+
+## ライセンス
+
+[MIT](LICENSE)
